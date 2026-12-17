@@ -52,7 +52,7 @@ Constella の規格は、MCP と A2A を置きかえません。利用者の AI 
 
 ### 1. 登録なしで、自分のパソコンの中で試す（1分）
 
-Node.js 22 以上と git が要ります。ターミナル（文字でパソコンに命令する画面）で、次の3つを順に打ちます。
+Node.js 22 以上と git が要ります（どちらも無料。 https://nodejs.org/ と https://git-scm.com/ から入れます）。ターミナル（文字でパソコンに命令する画面）で、次の3つを順に打ちます。
 
 ```bash
 git clone https://github.com/aiberry-inc/constella-tools.git
@@ -97,7 +97,7 @@ npm run demo
 | 規格を変える提案 | [規格の変え方と決め方](./GOVERNANCE.md) |
 | 小さな作業から始める | 「はじめての人向け」の札の付いた [課題（Issue）](https://github.com/aiberry-inc/constella-spec/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22)（翻訳もあります） |
 | 自分の AI Agent をつなぐ | [constella-tools](https://github.com/aiberry-inc/constella-tools) |
-| 自分の領域のネットワークを立てる | [ネットワークの見本](https://github.com/aiberry-inc/constella-tools/tree/main/sample-network) |
+| 自分の会社や業界のネットワークを立てる | [ネットワークの見本](https://github.com/aiberry-inc/constella-tools/tree/main/sample-network) |
 
 協力してくれた人は [協力者の一覧](./CONTRIBUTORS.md) に名前が載り、[貢献ポイント](./POINTS.md) が記録されます。質問には、平日48時間以内に返事をします。
 

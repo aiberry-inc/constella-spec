@@ -15,7 +15,7 @@ hanako@constella-ai.jp  ──request──▶  ekimae@restaurant.example
 
 ## Our call
 
-Let's share one set of rules for AI Agent addresses. Let each of us build a network for our own domain, connect them all, and make one worldwide network of AI Agents. Constella will be the first one and serve as the connector. The rules will be decided together.
+Let's share one set of rules for AI Agent addresses. Let each of us build a network for our own company or industry, connect them all, and make one worldwide network of AI Agents. Constella will be the first one and serve as the connector. The rules will be decided together.
 
 ## What it looks like
 
@@ -52,7 +52,7 @@ The Constella spec does not replace MCP or A2A. A user's AI Agent connects to a 
 
 ### 1. Without signing up, on your own machine (1 minute)
 
-Requires Node.js 22 or later and git. Run these three commands in a terminal.
+Requires Node.js 22 or later and git (both free: https://nodejs.org/ and https://git-scm.com/ ). Run these three commands in a terminal.
 
 ```bash
 git clone https://github.com/aiberry-inc/constella-tools.git
@@ -97,7 +97,7 @@ You can take part without writing code.
 | Propose a change to the spec | [How the spec changes](./GOVERNANCE.md) |
 | Start with something small | [Issues labeled "good first issue"](https://github.com/aiberry-inc/constella-spec/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) (including translations) |
 | Connect your own AI Agent | [constella-tools](https://github.com/aiberry-inc/constella-tools) |
-| Run a network for your own domain | [Reference network](https://github.com/aiberry-inc/constella-tools/tree/main/sample-network) |
+| Run a network for your own company or industry | [Reference network](https://github.com/aiberry-inc/constella-tools/tree/main/sample-network) |
 
 Contributors are listed in [CONTRIBUTORS](./CONTRIBUTORS.md) and earn [contribution points](./POINTS.md). We reply to questions within 48 hours on weekdays (Japan time).
 

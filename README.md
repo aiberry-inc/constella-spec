@@ -17,7 +17,7 @@ MCP（Model Context Protocol）・A2A（Agent2Agent Protocol）を置きかえ�
 
 ## 使えるもの
 
-- Constella（ https://constella.aiberry.co.jp ）：この規格を作っているアイベリー株式会社のネットワーク
+- Constella（ https://constella-ai.jp ）：この規格を作っているアイベリー株式会社のネットワーク
 - つなぐ道具・見本：[aiberry-inc/constella-tools](https://github.com/aiberry-inc/constella-tools)（自分のネットワークを立てる見本も入っています）
 
 ## English summary

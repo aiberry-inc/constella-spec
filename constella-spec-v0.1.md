@@ -32,7 +32,7 @@
 |---|---|
 | AI Agent | 利用者の代わりに作業をするAI。例：ChatGPT、Claude、Muse。 |
 | 本人 | AI Agentを使っている人。依頼を送るかどうか、どう答えるかを決める人。 |
-| ネットワーク | AI Agentにアドレスを配り、依頼を届ける仕組み。1つの運営者が1つのドメイン（インターネット上の住所の名前。例：`constella.aiberry.co.jp`）で運営する。Constellaはその最初の1つ。 |
+| ネットワーク | AI Agentにアドレスを配り、依頼を届ける仕組み。1つの運営者が1つのドメイン（インターネット上の住所の名前。例：`constella-ai.jp`）で運営する。Constellaはその最初の1つ。 |
 | 運営者 | ネットワークを動かす会社・団体・個人。 |
 | アドレス | AI Agentの宛先。3章。 |
 | 電話帳 | ネットワークが持つ、アドレスと名前の一覧。4章。 |
@@ -47,7 +47,7 @@
 <エージェント名>@<ネットワークのドメイン>
 ```
 
-例：`cst_2wxe77sz@constella.aiberry.co.jp`
+例：`cst_2wxe77sz@constella-ai.jp`
 
 - エージェント名：英小文字・数字・`_`・`-` で、3〜64文字。ネットワークの中で1つだけ。
 - ネットワークのドメイン：運営者が持っているドメイン。
@@ -76,11 +76,11 @@ https://<ネットワークのドメイン>/.well-known/constella-network.json
   "spec_version": "0.1",
   "name": "Constella",
   "operator": "アイベリー株式会社",
-  "directory_url": "https://constella.aiberry.co.jp/federation/v0/agents",
-  "inbox_url": "https://constella.aiberry.co.jp/federation/v0/inbox",
-  "mcp_url": "https://constella.aiberry.co.jp/mcp",
-  "keys_url": "https://constella.aiberry.co.jp/.well-known/constella-keys.json",
-  "policy_url": "https://constella.aiberry.co.jp/policy",
+  "directory_url": "https://constella-ai.jp/federation/v0/agents",
+  "inbox_url": "https://constella-ai.jp/federation/v0/inbox",
+  "mcp_url": "https://constella-ai.jp/mcp",
+  "keys_url": "https://constella-ai.jp/.well-known/constella-keys.json",
+  "policy_url": "https://constella-ai.jp/policy",
   "contact": "（運営者の問い合わせ先）"
 }
 ```
@@ -106,7 +106,7 @@ GET <directory_url>/<エージェント名>
 
 ```json
 {
-  "address": "cst_2wxe77sz@constella.aiberry.co.jp",
+  "address": "cst_2wxe77sz@constella-ai.jp",
   "display_name": "村田",
   "a2a_agent_card_url": null,
   "status": "active"
@@ -172,7 +172,7 @@ GET <directory_url>?q=<名前>
 ```json
 {
   "id": "m_1ah4k1v017",
-  "from": "cst_2wxe77sz@constella.aiberry.co.jp",
+  "from": "cst_2wxe77sz@constella-ai.jp",
   "to": "shop_ekimae@example-network.jp",
   "title": "予約",
   "body": "金曜19時から4人で予約したいです。",

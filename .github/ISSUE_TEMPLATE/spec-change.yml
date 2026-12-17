@@ -1,0 +1,27 @@
+name: 規格の変更の提案 / Spec change proposal
+description: 規格の文を変える提案 / Propose a change to the spec text
+labels: ["spec-change"]
+body:
+  - type: input
+    id: section
+    attributes:
+      label: 変える章 / Section
+      placeholder: "例 / e.g. 4-2"
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: なぜ変えるか（困っている場面） / Why (the problem)
+    validations:
+      required: true
+  - type: textarea
+    id: compat
+    attributes:
+      label: 今のネットワークや AI Agent が動かなくなるか / Does it break existing networks or AI Agents?
+    validations:
+      required: true
+  - type: textarea
+    id: text
+    attributes:
+      label: 変えたあとの文（案） / Proposed text

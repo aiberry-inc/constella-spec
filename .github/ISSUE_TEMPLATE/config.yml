@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: 質問 / Questions
+    url: https://github.com/aiberry-inc/constella-spec/discussions/categories/q-a
+    about: 使い方の質問は掲示板へ / Ask usage questions in Discussions
+  - name: 安全の問題 / Security issues
+    url: https://github.com/aiberry-inc/constella-spec/blob/main/SECURITY.md
+    about: 公開の Issue に書かず、メールで知らせてください / Report privately by email

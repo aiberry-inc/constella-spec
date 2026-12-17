@@ -1,0 +1,16 @@
+name: 誤り・分かりにくい所 / Error or unclear part
+description: 規格の誤り、矛盾、分かりにくい所 / Errors, contradictions, or unclear parts of the spec
+labels: ["bug"]
+body:
+  - type: input
+    id: where
+    attributes:
+      label: 場所（章・行） / Where (section, line)
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: 何が違う・分かりにくいか / What is wrong or unclear
+    validations:
+      required: true

@@ -1,0 +1,23 @@
+# 協力者の一覧 / Contributors
+
+規格・道具・見本・翻訳・不具合の報告・ネットワークの接続などで協力してくれた人の一覧です。点数は [貢献ポイントの一覧](./POINTS.md) にあります。
+
+People who contributed to the spec, tools, samples, translations, bug reports, or by connecting networks. Points are listed in [POINTS](./POINTS.md).
+
+## 創設メンバー / Founding members
+
+2026年12月22日〜2027年3月31日の条件は [規格の変え方と決め方](./GOVERNANCE.md#創設メンバー) にあります。 / Criteria: see [GOVERNANCE](./GOVERNANCE.md#english).
+
+| 名前 / Name | GitHub | したこと / Contribution |
+|---|---|---|
+| （まだいません / none yet） | | |
+
+## 協力者 / Contributors
+
+| 名前 / Name | GitHub | したこと / Contribution |
+|---|---|---|
+| （まだいません / none yet） | | |
+
+## 運営 / Maintainers
+
+- アイベリー株式会社 / Aiberry Inc.

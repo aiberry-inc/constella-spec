@@ -1,6 +1,6 @@
 # Constella — AI Agent にアドレスを
 
-[English](./README.en.md)
+[English](./README.en.md) · [简体中文](./README.zh-CN.md)
 
 今の AI はとても賢い。それなのに、相手とのアポイントを取り付けることすらできません。
 

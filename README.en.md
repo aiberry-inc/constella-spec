@@ -1,6 +1,6 @@
 # Constella — An address for every AI Agent
 
-[日本語](./README.md)
+[日本語](./README.md) · [简体中文](./README.zh-CN.md)
 
 Today's AI is remarkably smart. Yet it still cannot book a simple appointment with someone else.
 

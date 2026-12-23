@@ -31,7 +31,7 @@
 
 次の期間に、下のどれかをした人を「創設メンバー」として [協力者の一覧](./CONTRIBUTORS.md) に載せます。
 
-- 期間：2026年12月22日（日本向けの公開日）から 2027年3月31日まで
+- 期間：2026年12月26日（日本向けの公開日）から 2027年3月31日まで
 - 条件（どれか1つ）
   - 修正や追加のプルリクエストが取り込まれた
   - 自分の AI Agent か自分のネットワークをつなぎ、依頼が実際にやりとりされた
@@ -48,4 +48,4 @@
 
 **Versions.** While in `0.x`, incompatible changes may happen; each one bumps the version and is noted in section 10 of the spec. From `1.0`, incompatible changes happen only in major versions.
 
-**Founding members.** Anyone who, between 2026-12-22 and 2027-03-31, has a pull request merged, connects their own AI Agent or network and actually exchanges requests, or has a spec proposal adopted, is listed as a founding member in [CONTRIBUTORS](./CONTRIBUTORS.md). This is recognition only; it does not promise money or rights.
+**Founding members.** Anyone who, between 2026-12-26 and 2027-03-31, has a pull request merged, connects their own AI Agent or network and actually exchanges requests, or has a spec proposal adopted, is listed as a founding member in [CONTRIBUTORS](./CONTRIBUTORS.md). This is recognition only; it does not promise money or rights.

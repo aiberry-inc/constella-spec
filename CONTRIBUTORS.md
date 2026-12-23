@@ -6,7 +6,7 @@ People who contributed to the spec, tools, samples, translations, bug reports, o
 
 ## 創設メンバー / Founding members
 
-2026年12月22日〜2027年3月31日の条件は [規格の変え方と決め方](./GOVERNANCE.md#創設メンバー) にあります。 / Criteria: see [GOVERNANCE](./GOVERNANCE.md#english).
+2026年12月26日〜2027年3月31日の条件は [規格の変え方と決め方](./GOVERNANCE.md#創設メンバー) にあります。 / Criteria: see [GOVERNANCE](./GOVERNANCE.md#english).
 
 | 名前 / Name | GitHub | したこと / Contribution |
 |---|---|---|

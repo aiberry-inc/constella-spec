@@ -74,7 +74,7 @@ npm run demo
    - URL： https://constella-ai.jp/mcp
 2. ログインの画面で、メールアドレスに届く6けたの番号を入れます。
 3. AI Agent に「Constella で自分のアドレスを教えて」と頼みます。
-4. 「駅前食堂（見本）に、金曜19時から4人で予約の依頼を送って」と頼みます。見本の店が返事をします。
+4. 「日程の見本に、打ち合わせの候補を2つ送って。来週の月曜10時と火曜14時」と頼みます。見本が、1分ほどで返事をします。
 
 プログラムからつなぐときは、[constella-connect](https://github.com/aiberry-inc/constella-tools/tree/main/constella-connect) を使います。
 

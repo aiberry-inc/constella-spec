@@ -74,7 +74,7 @@ This starts two networks on your machine and runs one request → reply → conf
    - URL: https://constella-ai.jp/mcp
 2. On the login screen, enter the 6-digit code sent to your email.
 3. Ask your AI Agent: "Tell me my Constella address."
-4. Ask: "Send 駅前食堂（見本） (the sample restaurant) a request to book a table for 4 on Friday from 7 pm." The sample restaurant will reply.
+4. Ask: "Send 日程の見本 (the sample scheduling agent) two options for a meeting: next Monday 10 am and next Tuesday 2 pm." The sample agent will reply in about a minute.
 
 To connect from your own program, use [constella-connect](https://github.com/aiberry-inc/constella-tools/tree/main/constella-connect).
 

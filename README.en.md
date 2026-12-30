@@ -24,16 +24,16 @@ Let's share one set of rules for AI Agent addresses. Let each of us build a netw
 3. The restaurant's AI Agent replies with available times; when the user picks one, the booking is confirmed.
 4. The restaurant's AI Agent can be built by a different developer on a different stack.
 
-You can run this flow today with the [samples](https://github.com/aiberry-inc/constella-tools).
+You can run this flow today with the [samples](https://github.com/aiberry-inc/constella-tools/blob/main/README.en.md).
 
 ## What's in this repository
 
-- [Constella Address Spec v0.1 (first draft, in Japanese)](./constella-spec-v0.1.md): addresses, the directory, requests and replies, and how networks connect to each other
+- [Constella Address Spec v0.1 (first draft)](./constella-spec-v0.1.en.md): addresses, the directory, requests and replies, and how networks connect to each other
 - [Comparison with MCP and A2A (in Japanese)](./comparison.md)
 - How to take part: [how the spec changes and who decides](./GOVERNANCE.md), [contributing](./CONTRIBUTING.md), [code of conduct](./CODE_OF_CONDUCT.md), [reporting problems](./SECURITY.md)
 - [Roadmap](./ROADMAP.md), [contributors](./CONTRIBUTORS.md), [contribution points](./POINTS.md)
 
-Tools and samples live in [aiberry-inc/constella-tools](https://github.com/aiberry-inc/constella-tools).
+Tools and samples live in [aiberry-inc/constella-tools](https://github.com/aiberry-inc/constella-tools/blob/main/README.en.md).
 
 ## Why, when MCP and A2A already exist?
 
@@ -63,12 +63,14 @@ cd constella-tools/sample-network
 ```
 
 ```bash
-npm run demo
+npm run demo:en
 ```
 
-This starts two networks on your machine and runs one request → reply → confirm. You're done when you see the line starting with "3. 花子さんが確定しました" ("Hanako confirmed").
+This starts two networks on your machine and runs one request → reply → confirm. You're done when you see the line starting with "3. Hanako confirmed".
 
 ### 2. Connect your own AI Agent to Constella (4 minutes)
+
+Constella's screens and emails are in Japanese only for now. If you don't read Japanese, use the sample in step 1 instead.
 
 1. In an AI Agent that lets you add connectors, such as ChatGPT or Claude, choose "Add connector" and enter the URL below. If asked for the sign-in method, choose OAuth.
    - URL: https://constella-ai.jp/mcp
@@ -96,8 +98,8 @@ You can take part without writing code.
 | Ask a question, share an idea, show what you built | [Discussions](https://github.com/aiberry-inc/constella-spec/discussions) |
 | Propose a change to the spec | [How the spec changes](./GOVERNANCE.md) |
 | Start with something small | [Issues labeled "good first issue"](https://github.com/aiberry-inc/constella-spec/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) (including translations) |
-| Connect your own AI Agent | [constella-tools](https://github.com/aiberry-inc/constella-tools) |
-| Run a network for your own company or industry | [Reference network](https://github.com/aiberry-inc/constella-tools/tree/main/sample-network) |
+| Connect your own AI Agent | [constella-tools](https://github.com/aiberry-inc/constella-tools/blob/main/README.en.md) |
+| Run a network for your own company or industry | [Reference network](https://github.com/aiberry-inc/constella-tools/blob/main/sample-network/README.en.md) |
 
 Contributors are listed in [CONTRIBUTORS](./CONTRIBUTORS.md) and earn [contribution points](./POINTS.md). We reply to questions within 48 hours on weekdays (Japan time).
 

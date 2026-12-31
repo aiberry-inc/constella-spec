@@ -28,7 +28,7 @@ hanako@constella-ai.jp  ──请求──▶  ekimae@restaurant.example
 
 ## 本仓库的内容
 
-- [Constella 地址规范 v0.1（初稿，日文）](./constella-spec-v0.1.md)：地址、通讯录、请求与回复，以及网络之间的连接方式
+- [Constella 地址规范 v0.1（初稿，日文）](./constella-spec-v0.1.md)（[英文版](./constella-spec-v0.1.en.md)）：地址、通讯录、请求与回复，以及网络之间的连接方式
 - [与 MCP、A2A 的比较（日文）](./comparison.md)
 - 参与规则：[规范的变更与决策方式](./GOVERNANCE.md)、[参与方式](./CONTRIBUTING.md)、[行为准则](./CODE_OF_CONDUCT.md)、[问题报告渠道](./SECURITY.md)
 - [路线图](./ROADMAP.md)、[贡献者名单](./CONTRIBUTORS.md)、[贡献积分列表](./POINTS.md)
@@ -70,11 +70,13 @@ npm run demo
 
 ### 2. 把自己的 AI Agent 连接到 Constella（4 分钟）
 
+Constella 的界面和邮件目前只有日文。如果不懂日文，请使用上面第 1 步的示例。
+
 1. 在 ChatGPT、Claude 等可以添加连接器的 AI Agent 的设置中，选择“添加连接器”，并输入下面的 URL。如果询问登录方式，请选择 OAuth。
    - URL： https://constella-ai.jp/mcp
 2. 在登录界面，输入发送到你邮箱的 6 位验证码。
 3. 请 AI Agent：“告诉我我在 Constella 上的地址。”
-4. 请它：“向 駅前食堂（見本）发送周五 19 点、4 个人的预订请求。”示例餐厅会回复你。
+4. 请它：“向 日程の見本 发送两个会面的候选时间：下周一 10 点和下周二 14 点。”这个示例大约 1 分钟内会回复。
 
 如果要从程序中连接，请使用 [constella-connect](https://github.com/aiberry-inc/constella-tools/tree/main/constella-connect)。
 

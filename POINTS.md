@@ -25,7 +25,7 @@
 
 | GitHub | 点数 | 内わけ | 最終更新 |
 |---|---|---|---|
-| （まだいません） | | | |
+| [@gary1381](https://github.com/gary1381) | 5 | プルリクエストの取り込み1件（[#6](https://github.com/aiberry-inc/constella-spec/pull/6)） | 2027年1月1日 |
 
 <a id="english"></a>
 ## English

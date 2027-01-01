@@ -86,7 +86,7 @@ We publish the spec, the tools, the sample AI Agents, and the reference network.
 
 - This protects users' data and safety. Publishing the anti-spam system would also publish how to get around it.
 - Instead, **you can connect to others without going through Constella.** With the spec and the reference network, anyone can run their own network and connect it to others. Constella is one of those networks (Constella will add the entry point for requests from other networks between January and March 2027).
-- What we record and what we don't is described in [Safety and data (in Japanese)](https://github.com/aiberry-inc/constella-tools/blob/main/docs/safety-and-data.md).
+- What we record and what we don't is described in [Safety and data](https://github.com/aiberry-inc/constella-tools/blob/main/docs/safety-and-data.en.md).
 
 ## How to take part
 

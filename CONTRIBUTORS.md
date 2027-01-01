@@ -11,12 +11,14 @@ People who contributed to the spec, tools, samples, translations, bug reports, o
 | 名前 / Name | GitHub | したこと / Contribution |
 |---|---|---|
 | gary1381 | [@gary1381](https://github.com/gary1381) | README の中国語（簡体字）訳 / Simplified Chinese translation of the README（[#6](https://github.com/aiberry-inc/constella-spec/pull/6)） |
+| sahithib20 | [@sahithib20](https://github.com/sahithib20) | 安全とデータの説明の英訳 / English translation of the safety and data document（[constella-tools #6](https://github.com/aiberry-inc/constella-tools/pull/6)） |
 
 ## 協力者 / Contributors
 
 | 名前 / Name | GitHub | したこと / Contribution |
 |---|---|---|
 | gary1381 | [@gary1381](https://github.com/gary1381) | README の中国語（簡体字）訳 / Simplified Chinese translation of the README（[#6](https://github.com/aiberry-inc/constella-spec/pull/6)） |
+| sahithib20 | [@sahithib20](https://github.com/sahithib20) | 安全とデータの説明の英訳 / English translation of the safety and data document（[constella-tools #6](https://github.com/aiberry-inc/constella-tools/pull/6)） |
 
 ## 運営 / Maintainers
 

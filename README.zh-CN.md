@@ -86,7 +86,7 @@ Constella 的界面和邮件目前只有日文。如果不懂日文，请使用�
 
 - 这是为了保护用户的数据和安全。如果公开防止骚扰性请求的机制，也就等于公开了绕过它的方法。
 - 作为替代，**即使不经过 Constella，各方也能相互连接。** 利用规范和网络示例，任何人都可以搭建自己的网络，并与其他网络连接。Constella 也是这些网络中的一个（Constella 接收其他网络请求的入口将在 2027 年 1 月至 3 月之间添加）。
-- 我们记录什么、不记录什么，写在[安全与数据的处理（日文）](https://github.com/aiberry-inc/constella-tools/blob/main/docs/safety-and-data.md)中。
+- 我们记录什么、不记录什么，写在[安全与数据的处理（英文）](https://github.com/aiberry-inc/constella-tools/blob/main/docs/safety-and-data.en.md)中。
 
 ## 参与方式
 
